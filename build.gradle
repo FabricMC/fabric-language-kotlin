@@ -104,9 +104,10 @@ tasks.withType(JavaCompile).configureEach {
     it.options.release = 8
 }
 
-tasks.withType(org.jetbrains.kotlin.gradle.tasks.KotlinCompile).all {
-    kotlinOptions {
-        jvmTarget = "1.8"
+import org.jetbrains.kotlin.gradle.dsl.JvmTarget
+kotlin {
+    compilerOptions {
+        jvmTarget = JvmTarget.JVM_1_8
     }
 }
 
